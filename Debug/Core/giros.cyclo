@@ -1,0 +1,13 @@
+../Core/giros.c:35:14:Giros_Abs	2
+../Core/giros.c:40:16:Giros_LimitPwm	1
+../Core/giros.c:53:13:Giros_BeginStop	1
+../Core/giros.c:62:13:Giros_Start	6
+../Core/giros.c:95:6:Giros_Init	1
+../Core/giros.c:103:6:TurnLeft90	2
+../Core/giros.c:108:6:TurnRight90	2
+../Core/giros.c:113:6:Turn180	2
+../Core/giros.c:118:6:Giros_Update	10
+../Core/giros.c:170:6:Giros_Stop	2
+../Core/giros.c:178:6:Giros_IsBusy	1
+../Core/giros.c:183:15:Giros_GetResult	1
+../Core/giros.c:188:7:Giros_GetDeltaDeg	1
