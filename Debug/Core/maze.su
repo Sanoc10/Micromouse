@@ -1,0 +1,6 @@
+../Core/Src/maze.c:5:6:Maze_Init	0	static
+../Core/Src/maze.c:17:6:Maze_Clear	8	static
+../Core/Src/maze.c:38:6:Maze_SetWall	24	static
+../Core/Src/maze.c:57:6:Maze_MarkVisited	16	static
+../Core/Src/maze.c:65:9:Maze_IsInside	0	static
+../Core/Src/maze.c:70:18:Maze_GetCell	16	static

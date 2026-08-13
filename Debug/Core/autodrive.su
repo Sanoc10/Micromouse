@@ -1,0 +1,12 @@
+../Core/Src/autodrive.c:7:13:Autodrive_SetState	0	static
+../Core/Src/autodrive.c:15:13:Autodrive_EnterError	8	static
+../Core/Src/autodrive.c:35:13:Autodrive_ReadWalls	16	static
+../Core/Src/autodrive.c:44:13:Autodrive_Decide	4	static
+../Core/Src/autodrive.c:105:6:Autodrive_Init	0	static
+../Core/Src/autodrive.c:131:6:Autodrive_Start	16	static
+../Core/Src/autodrive.c:151:6:Autodrive_Update	16	static
+../Core/Src/autodrive.c:270:6:Autodrive_Abort	8	static
+../Core/Src/autodrive.c:290:9:Autodrive_IsBusy	8	static
+../Core/Src/autodrive.c:299:9:Autodrive_HasError	8	static
+../Core/Src/autodrive.c:304:17:Autodrive_GetState	0	static
+../Core/Src/autodrive.c:309:20:Autodrive_GetProgress	16	static

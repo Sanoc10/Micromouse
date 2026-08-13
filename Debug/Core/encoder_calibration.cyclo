@@ -1,0 +1,13 @@
+../Core/Src/encoder_calibration.c:31:16:EncoderCalibration_Abs32	2
+../Core/Src/encoder_calibration.c:40:16:EncoderCalibration_TargetPulses	1
+../Core/Src/encoder_calibration.c:46:16:EncoderCalibration_LimitPwm	1
+../Core/Src/encoder_calibration.c:60:6:EncoderCalibration_Init	1
+../Core/Src/encoder_calibration.c:75:6:EncoderCalibration_Start	1
+../Core/Src/encoder_calibration.c:80:6:EncoderCalibration_StartCells	1
+../Core/Src/encoder_calibration.c:85:6:EncoderCalibration_StartCellsPwm	3
+../Core/Src/encoder_calibration.c:108:6:EncoderCalibration_SetPwm	1
+../Core/Src/encoder_calibration.c:117:9:EncoderCalibration_GetPwm	1
+../Core/Src/encoder_calibration.c:126:6:EncoderCalibration_Update	13
+../Core/Src/encoder_calibration.c:227:27:EncoderCalibration_GetState	1
+../Core/Src/encoder_calibration.c:232:9:EncoderCalibration_IsBusy	2
+../Core/Src/encoder_calibration.c:247:6:EncoderCalibration_Abort	1

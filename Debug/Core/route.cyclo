@@ -1,0 +1,5 @@
+../Core/Src/route.c:5:6:Route_Init	2
+../Core/Src/route.c:17:6:Route_StartPlanning	2
+../Core/Src/route.c:32:6:Route_Update	3
+../Core/Src/route.c:46:14:Route_GetNextAction	3
+../Core/Src/route.c:56:13:Route_GetState	2

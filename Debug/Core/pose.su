@@ -1,0 +1,7 @@
+../Core/Src/pose.c:5:6:Pose_Init	0	static
+../Core/Src/pose.c:10:6:Pose_Reset	0	static
+../Core/Src/pose.c:25:6:Pose_MoveForwardCell	0	static
+../Core/Src/pose.c:57:6:Pose_TurnLeft	0	static
+../Core/Src/pose.c:65:6:Pose_TurnRight	0	static
+../Core/Src/pose.c:73:6:Pose_TurnAround	0	static
+../Core/Src/pose.c:81:18:Pose_GetCell	0	static

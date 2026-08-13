@@ -1,0 +1,16 @@
+../Core/Src/motors.c:15:16:Motors_LimitCommand	0	static
+../Core/Src/motors.c:28:17:Motors_CommandToPwm	0	static
+../Core/Src/motors.c:40:13:Motors_WriteDirection	16	static
+../Core/Src/motors.c:63:16:Motors_ApplyInversion	0	static
+../Core/Src/motors.c:68:6:Motors_Init	8	static
+../Core/Src/motors.c:83:6:Motors_Enable	0	static
+../Core/Src/motors.c:91:6:Motors_Disable	8	static
+../Core/Src/motors.c:100:6:Motors_SetLeft	24	static
+../Core/Src/motors.c:120:6:Motors_SetRight	24	static
+../Core/Src/motors.c:140:6:Motors_Set	8	static
+../Core/Src/motors.c:146:6:Motors_StopCoast	8	static
+../Core/Src/motors.c:156:6:Motors_Brake	8	static
+../Core/Src/motors.c:166:14:Motors_GetState	0	static
+../Core/Src/motors.c:171:6:Motors_ManualTestStart	8	static
+../Core/Src/motors.c:178:6:Motors_ManualTestUpdate	0	static
+../Core/Src/motors.c:242:18:Motors_ManualTestGetState	0	static

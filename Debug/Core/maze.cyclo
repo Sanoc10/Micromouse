@@ -1,0 +1,6 @@
+../Core/Src/maze.c:5:6:Maze_Init	2
+../Core/Src/maze.c:17:6:Maze_Clear	4
+../Core/Src/maze.c:38:6:Maze_SetWall	4
+../Core/Src/maze.c:57:6:Maze_MarkVisited	3
+../Core/Src/maze.c:65:9:Maze_IsInside	3
+../Core/Src/maze.c:70:18:Maze_GetCell	3
